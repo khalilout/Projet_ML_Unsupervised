@@ -1,17 +1,4 @@
-########################################################################
-# requirements.txt — Projet Smart Grid / Clustering de courbes de charge
-# London Smart Meters (Kaggle) — M1 Data Science & IA, ISI Dakar
-#
-# Installation :
-#   python -m venv venv
-#   source venv/bin/activate   (ou venv\Scripts\activate sous Windows)
-#   pip install -r requirements.txt
-########################################################################
 
-# --- Environnement notebook ---
-#jupyter
-
-# --- Manipulation de données ---
 numpy==1.26.4
 pandas==2.2.3
 pyarrow==17.0.0          # lecture/écriture rapide parquet, utile pour les gros fichiers halfhourly
@@ -48,3 +35,13 @@ holidays==0.57
 
 # --- Récupération des données Kaggle en ligne de commande (optionnel) ---
 kaggle==1.6.17
+
+
+streamlit>=1.36
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+plotly>=5.18
+matplotlib>=3.7
+seaborn>=0.12
